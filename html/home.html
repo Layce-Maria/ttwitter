@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="home page do TTwitter">
+    <title>Home - TTwitter</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    <header>
+            <img src="../img/logo-tt-2.svg" alt="logo do TTwitter">
+        <div class="busca">
+            <form action="" role="search">
+                <input type="search" id="busca" name="busca" placeholder="Buscar" aria-label="barra de busca">
+                <button type="submit" aria-label="enviar busca">
+                    <img src="../img/vector-lupa.svg" alt="lupa de busca">
+                </button>
+            </form>
+        </div>
+    </header>
+    <div class="conteudo-home">
+        <nav>
+            <a href="home.html">
+                <img src="../img/vector-home.svg" alt="vetor de casa que leva à home page">
+            </a>
+            <a href="#"> <!--accesso às notificações-->
+                <img src="../img/vector-notify.svg" alt="sino de notificações">
+            </a>
+            <a href="#"> <!--acesso aos comentários-->
+                <img src="../img/vector-coments.svg" alt="acesso aos comentários">
+            </a>
+            <a href="#"> <!-- acesso às configurações-->
+                <img src="../img/vector-config.svg" alt="acesso às configurações">
+            </a>
+        </nav>
+        <main>
+            <h1 class="sr-only">Página inicial - TTwitter</h1>
+            <div class="post">
+                <form action="">
+                    <input type="text" id="post" name="post" placeholder="No que está pensando...?" aria-label="postagem do usuário">
+                    <div class="acoes-post">
+                        <div class="adicoes-post">
+                            <button type="button" aria-label="botão de adicionar imagem">
+                                <img src="../img/img-icon.png" alt="">
+                            </button>
+                            <button type="button" aria-label="botão de adicionar emoji">
+                                <img src="../img/emoji.png" alt="">
+                            </button>
+                            <button type="button" aria-label="botão de adicionar link">
+                                <img src="../img/link-icon.png" alt="">
+                            </button>
+                        </div>
+                        <div class="botao-postar">
+                            <button type="submit">Postar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <article>
+                <div class="foto">
+                    <img src="../img/img-post.png" alt="imagem de uma personagem de anime de cabelo, brinco e roupas rosas segurando um gato branco">
+                </div>
+                <div class="usuario-interacoes">
+                    <div class="usuario">
+                        <img src="../img/user.png" alt="foto de perfil do usuário">
+                        <p><a href="#">@usuario</a></p><!--link para a página do usuário-->
+                    </div>
+                    <div class="interacoes"> 
+                        <button type="button" aria-label="botão de comentário">
+                            <img src="../img/coment-post.svg" alt="">
+                        </button>
+                        <button type="button" aria-label="botão de like">
+                            <img src="../img/like.png" alt="">
+                        </button>
+                        <button type="button" aria-label="botão de favoritar">
+                            <img src="../img/heart.svg" alt="">
+                        </button>
+                    </div>
+                </div>
+                <p>Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum</p>
+            </article>
+        </main>
+        <aside>
+                <h2 class="titulo-desktop">Pessoas que voce talvez conheça</h2>
+                <h2 class="titulo-mobile">Talvez você conheça</h2>
+                <ul>
+                    <li>
+                        <div class="usuario">
+                            <img src="../img/user.png" alt="foto de perfil do usuário">
+                            <p><a href="#">@usuario</a></p><!--link para a página do usuário-->
+                            <button type="button">Adicionar</button>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="usuario">
+                            <img src="../img/user.png" alt="foto de perfil do usuário">
+                            <p><a href="#">@usuario</a></p><!--link para a página do usuário-->
+                            <button type="button">Adicionar</button>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="usuario">
+                            <img src="../img/user.png" alt="foto de perfil do usuário">
+                            <p><a href="#">@usuario</a></p><!--link para a página do usuário-->
+                            <button type="button">Adicionar</button>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="usuario">
+                            <img src="../img/user.png" alt="foto de perfil do usuário">
+                            <p><a href="#">@usuario</a></p><!--link para a página do usuário-->
+                            <button type="button">Adicionar</button>
+                        </div>
+                    </li>
+                </ul>
+        </aside>
+    </div>
+</body>
+</html>

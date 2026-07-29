@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="cadastro do perfil do usuário na rede social chamada TTwitter">
+    <title>Cadastro - TTwitter</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cadastro_login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <h1>Cadastro</h1>
+        <form action="">
+            <div class="perguntas">
+                <fieldset>
+                    <legend>Nome</legend>
+                    <input type="text" id="user" name="user" placeholder="nome de usuário">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Email</legend>
+                    <input type="email" id="email" name="email" placeholder="example@email.com">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Data de nascimento</legend>
+                    <input type="text" id="nascimento" name="nascimento" placeholder="xx/xx/xxxx">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Senha</legend>
+                    <input type="password" id="senha" name="senha" placeholder=". . . . . . . . .">
+                    <img src="../img/visibility.png" alt="Mostrar senha">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Confirmar senha</legend>
+                    <input type="password" id="confirma-senha" name="confirma-senha" placeholder=". . . . . . . . .">
+                    <img src="../img/visibility.png" alt="Mostrar senha">
+                </fieldset>
+            </div>
+            <div class="termos">
+                <input type="checkbox" id="termos" name="termos" />
+                <label for="termos"><span>Li e estou de acordo com os <a href="#">Termos</a> e <a href="#">Condições de uso.</a></span></label><br />
+            </div>
+            <button type="submit">Cadastrar</button>
+            <div class="cadastro-login">
+                <p><a href="index.html">Fazer Login</a></p>
+            </div>
+        </form>
+    </main>
+    <aside>
+        <img src="../img/logo-TT.png" alt="Logo do TTwitter">
+    </aside>
+</body>
+</html>

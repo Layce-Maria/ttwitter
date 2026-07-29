@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background-color:#181B24;
+    font-family: "Inter", Arial, sans-serif; 
+    min-height:100vh;
+}
+
+a {
+    color:#105F74;
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+input {
+    border: none;
+    background: none;
+    color: #FFFFFF;
+}
+
+ul {
+    list-style: none;
+}
+
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+}
